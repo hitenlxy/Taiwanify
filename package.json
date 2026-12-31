@@ -4,7 +4,14 @@
   "private": true,
   "description": "Taiwan Traditional Chinese userscript",
   "license": "MIT",
-  "scripts": {"build": "node scripts/build.cjs", "test": "node --test tests/*.test.cjs"},
-  "dependencies": {"opencc-js": "1.4.2"},
-  "devDependencies": {"jsdom": "26.1.0"}
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "test": "node --test tests/*.test.cjs"
+  },
+  "dependencies": {
+    "opencc-js": "1.4.2"
+  },
+  "devDependencies": {
+    "jsdom": "31.3.0"
+  }
 }
